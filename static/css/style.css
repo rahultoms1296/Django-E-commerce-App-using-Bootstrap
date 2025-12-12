@@ -1,0 +1,20 @@
+/* static/css/styles.css */
+
+/* Small shadow and hover effect for cards */
+.card:hover {
+    transform: translateY(-3px);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Make navbar brand a bit bigger */
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+/* Example: carousel controls bigger clickable area on desktop */
+@media (min-width: 768px) {
+    #carouselPrev,
+    #carouselNext {
+        width: 8%;
+    }
+}

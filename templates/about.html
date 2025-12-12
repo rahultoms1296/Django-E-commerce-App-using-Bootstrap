@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>About Us</h2>
+<hr>
+
+<div class="row">
+    <div class="col-md-8">
+        <p>
+            <strong>MyShop</strong> is an online shopping platform designed to make buying everyday
+            products simple, safe and affordable. From electronics and gadgets to fashion and daily
+            essentials, we aim to bring a wide range of quality products to your doorstep.
+        </p>
+
+        <h5 class="mt-4">Our Mission</h5>
+        <p>
+            Our mission is to provide a smooth online shopping experience with clear product details,
+            transparent pricing and fast delivery. We want customers to feel confident from the moment
+            they browse a product till it arrives safely at their home.
+        </p>
+
+        <h5 class="mt-4">Why Shop With Us?</h5>
+        <ul>
+            <li><strong>Carefully selected products</strong> with clear descriptions and images.</li>
+            <li><strong>Secure payments</strong> using trusted payment gateways.</li>
+            <li><strong>Easy browsing</strong> with a clean, mobile-friendly design built using
+                Python (Django) and Bootstrap.</li>
+            <li><strong>Customer support</strong> to help you with orders, returns and FAQs.</li>
+        </ul>
+
+        <h5 class="mt-4">Technology Behind MyShop</h5>
+        <p>
+            MyShop is built using <strong>Python / Django</strong> for the backend and
+            <strong>Bootstrap</strong> for the frontend. Product details like title, description,
+            price and image URL are stored in a PostgreSQL database and displayed dynamically on the
+            website. This mini project demonstrates how a real ecommerce application can be designed
+            using modern web technologies.
+        </p>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Our Values</h5>
+                <ul class="mb-0">
+                    <li>Honesty in pricing</li>
+                    <li>Simple and clean user experience</li>
+                    <li>Fast and reliable service</li>
+                    <li>Continuous improvement using technology</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

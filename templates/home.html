@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- HERO SECTION -->
+<div class="bg-light p-5 mb-4 rounded-3">
+    <div class="container-fluid py-3">
+        <h1 class="display-6 fw-bold">Welcome to MyShop</h1>
+        <p class="col-md-8 fs-5">
+            Discover amazing products at great prices. This is a simple ecommerce application
+            built with Python (Django) and Bootstrap.
+        </p>
+        <a href="{% url 'products' %}" class="btn btn-primary btn-lg">Shop Now</a>
+    </div>
+</div>
+
+<!-- CAROUSEL -->
+<h2 class="mb-3">Featured Products</h2>
+
+{% if featured_products %}
+<div id="featuredCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        {% for product in featured_products %}
+        <div class="carousel-item {% if forloop.first %}active{% endif %}">
+            <div class="row justify-content-center">
+                <div class="col-md-6 text-center">
+                    <img src="{{ product.image_url }}"
+                         class="d-block w-100 rounded"
+                         alt="{{ product.title }}"
+                         style="max-height: 350px; object-fit: cover;">
+                </div>
+            </div>
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>{{ product.title }}</h5>
+                <p>₹ {{ product.price }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true" style="background-color: rgba(0, 0, 0, 0.5); border-radius: 50%; padding: 20px;"></span>
+    <span class="visually-hidden">Previous</span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true" style="background-color: rgba(0, 0, 0, 0.5); border-radius: 50%; padding: 20px;"></span>
+    <span class="visually-hidden">Next</span>
+</button>
+
+</div>
+{% else %}
+<p>No featured products yet. Please add some products in the database.</p>
+{% endif %}
+{% endblock content %}
